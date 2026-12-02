@@ -169,8 +169,8 @@ ACAMS · Exam Feb 2027
 
 ## 🚀 Featured projects
 
-Both are open for inspection. Methodology, checklists and case studies are
-documented — reuse them under the licence shown in each repository.
+All three are public. Methodology, checklists and case studies are documented —
+reuse them under the licence shown in each repository.
 
 | Project | Focus | What it does |
 |:--|:--|:--|
