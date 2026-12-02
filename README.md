@@ -1,88 +1,196 @@
 <div align="center">
 
-# Federico Losada Facente
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=180&section=header&text=Federico%20Losada%20Facente&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Compliance%20Engineering&descAlignY=58&descSize=18" width="100%" />
 
-**Compliance Engineering · AML/CFT · AI Governance · MiCA**
+<a href="https://linkedin.com/in/losadafacentef">
+  <img src="https://img.shields.io/badge/LinkedIn-losadafacentef-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:losadaf@gmail.com">
+  <img src="https://img.shields.io/badge/Email-losadaf%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Madrid-Spain-3fb950?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-losadafacentef-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/losadafacentef)
-[![Email](https://img.shields.io/badge/Email-losadaf%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:losadaf@gmail.com)
-[![Location](https://img.shields.io/badge/Madrid-Spain-informational)](#)
+<br/><br/>
+
+**Regulation defines what must be controlled. Engineering proves it.**
+
+<br/>
 
 </div>
 
----
+## 🎯 What I do
 
-## Profile
+I turn regulatory obligations into **executable, auditable controls**.
 
-Governance, Risk & Compliance leader with **20+ years** in insurance and financial
-services, now building **technical tooling for regulatory compliance**. Certified DPO
-(AEPD) · CAMS Candidate (Feb 2027).
+Twenty-plus years reading regulation from the inside — insurance, financial services,
+corporate governance — and the last few years building the technical layer that makes
+compliance **traceable, scalable and defensible** under supervisory review.
 
-I work at the intersection of **regulation and code** — the regulatory framework defines
-*what* must be controlled, the engineering proves it *at scale*, *traceably*, and
-*defensibly* under supervisory review.
+<br/>
 
-<!-- TODO: Insertar narrativa de posicionamiento personal (1-2 párrafos) -->
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🧭 The gap I work in
 
-## Regulatory & Technical Stack
+Most compliance teams understand the regulation but cannot instrument it.
+Most engineering teams can instrument anything but do not read the regulation.
 
-### Regulatory domains
+**Both are needed. Rarely in the same person.**
 
-![MiCA](https://img.shields.io/badge/MiCA-Reg.%20(EU)%202023%2F1114-1f6feb?style=flat)
-![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Reg.%20(EU)%202024%2F1689-6f42c1?style=flat)
-![DORA](https://img.shields.io/badge/DORA-Reg.%20(EU)%202022%2F2554-0e8a16?style=flat)
-![NIS2](https://img.shields.io/badge/NIS2-Directive%20(EU)%202022%2F2555-0e8a16?style=flat)
-![GDPR](https://img.shields.io/badge/GDPR-Reg.%20(EU)%202016%2F679-d73a4a?style=flat)
-![LOPDGDD](https://img.shields.io/badge/LOPDGDD-LO%203%2F2018-d73a4a?style=flat)
+</td>
+<td width="50%" valign="top">
 
-### Standards & frameworks
+### 🔨 What that looks like
 
-![ISO 42001](https://img.shields.io/badge/ISO%2FIEC%2042001-AI%20management-informational?style=flat)
-![ISO 27001](https://img.shields.io/badge/ISO%2FIEC%2027001-InfoSec-informational?style=flat)
-![ISO 23894](https://img.shields.io/badge/ISO%2FIEC%2023894-AI%20risk%20mgmt-informational?style=flat)
-![ISO 31000](https://img.shields.io/badge/ISO%2031000-Enterprise%20risk-informational?style=flat)
-![MAGERIT](https://img.shields.io/badge/MAGERIT%2FPILAR-ENS-informational?style=flat)
-![COBIT](https://img.shields.io/badge/COBIT-Governance-informational?style=flat)
-![NIST](https://img.shields.io/badge/NIST%20%2F%20MITRE%20ATT%26CK-Frameworks-informational?style=flat)
+- Obligation → control traceability
+- Automated horizon scanning
+- Risk scoring with explainability
+- DPIA and RoPA that survive audit
 
-### Technical stack
+</td>
+</tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Hyperledger Fabric](https://img.shields.io/badge/Hyperledger%20Fabric-2F3134?style=flat&logo=hyperledger&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+<br/>
 
-### Certifications
-
-> [!IMPORTANT]
-> **Certified Data Protection Officer (DPO)** — AEPD / CERPER Scheme · Cert. No. ES2515689
-
-- **CAMS Candidate** — ACAMS · exam scheduled February 2027
-- **AI Governance, Risk & Compliance** (200 h) — EU AI Act, ISO/IEC 42001, ISO 31000, ISO/IEC 23894 · Nov 2026
-- **Enterprise Open-Source Blockchain Solutions** (150 h) — Hyperledger Fabric, Alastria DIDs · Jun 2026
-- **Blockchain in Financial Markets** (150 h) — MiCA, crypto-asset taxation · Apr 2026
-
----
-
-## Featured Projects
-
-<!-- TODO: Insertar enlaces cuando los repositorios estén publicados -->
-
-| Project | Focus | What it does |
-|---|---|---|
-| **Compliance Sentinel** | MiCA · DORA · EU AI Act · SEPBLAC | Multi-agent AI regulatory horizon scanning |
-| **MiCA Compliance Toolkit** | Regulation (EU) 2023/1114 | CASP obligation mapping & gap assessment |
-| **AI Governance Framework** | EU AI Act · ISO/IEC 42001 | AI system registry, risk classification, DPIA linkage |
-| **AML Risk Scoring** | AML/CFT · RBA · FATF | Risk-based customer scoring models |
-| **DPO Privacy Toolkit** | GDPR · LOPDGDD | DPIA automation & records of processing (RoPA) |
-
----
+## 🏛️ Regulatory domains
 
 <div align="center">
-<sub>Tooling and frameworks only. No client data, no production credentials.</sub>
+
+<img src="https://img.shields.io/badge/MiCA-Reg.%20(EU)%202023%2F1114-1f6feb?style=flat-square" />
+<img src="https://img.shields.io/badge/EU_AI_Act-Reg.%20(EU)%202024%2F1689-6f42c1?style=flat-square" />
+<img src="https://img.shields.io/badge/DORA-Reg.%20(EU)%202022%2F2554-0e8a16?style=flat-square" />
+<img src="https://img.shields.io/badge/NIS2-Dir.%20(EU)%202022%2F2555-0e8a16?style=flat-square" />
+<br/>
+<img src="https://img.shields.io/badge/GDPR-Reg.%20(EU)%202016%2F679-d73a4a?style=flat-square" />
+<img src="https://img.shields.io/badge/LOPDGDD-LO%203%2F2018-d73a4a?style=flat-square" />
+<img src="https://img.shields.io/badge/AML%2FCFT-FATF_%C2%B7_SEPBLAC-darkred?style=flat-square" />
+
+</div>
+
+## 📐 Standards & frameworks
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ISO%2FIEC_42001-AI_management-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/ISO%2FIEC_27001-InfoSec-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/ISO%2FIEC_23894-AI_risk-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/ISO_31000-Enterprise_risk-30363d?style=flat-square" />
+<br/>
+<img src="https://img.shields.io/badge/MAGERIT_%2F_PILAR-ENS-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/COBIT-Governance-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-Threat_informed-30363d?style=flat-square" />
+
+</div>
+
+## ⚙️ Technical stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/Hyperledger_Fabric-2F3134?style=flat-square&logo=hyperledger&logoColor=white" />
+<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+
+</div>
+
+<br/>
+
+## 🎓 Certifications
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/✅-CERTIFIED-1f6feb?style=for-the-badge" />
+
+**Data Protection Officer**
+DPO · AEPD / CERPER
+<sub>`Cert. No. ES2515689`</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/⏳-IN_PROGRESS-yellow?style=for-the-badge" />
+
+**CAMS**
+ACAMS · Exam Feb 2027
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/✅-COMPLETED-3fb950?style=for-the-badge" />
+
+**AI Governance, Risk & Compliance**
+200 h · Nov 2026
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/✅-COMPLETED-3fb950?style=for-the-badge" />
+
+**Enterprise Open-Source**
+**Blockchain Solutions**
+150 h · Jun 2026
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/✅-COMPLETED-3fb950?style=for-the-badge" />
+
+**Blockchain in**
+**Financial Markets**
+150 h · Apr 2026
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/▶-NEXT-blue?style=for-the-badge" />
+
+**MiCA in practice**
+<sub>Regulation (EU) 2023/1114</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🚀 Featured projects
+
+> [!NOTE]
+> Repositories are currently **private** pending internal review. They will be published
+> once the regulatory content is validated.
+
+| Project | Focus | What it does |
+|:--|:--|:--|
+| **[Compliance Sentinel](https://github.com/losadaf/compliance-sentinel)** | MiCA · DORA · EU AI Act · SEPBLAC | Multi-agent AI for regulatory horizon scanning |
+| **[MiCA Whitepaper Framework](https://github.com/losadaf/mica-whitepaper-framework)** | Reg. (EU) 2023/1114 · Title II | White paper requirements, Art. 4–15 |
+| **[Crypto AML Forensics Lab](https://github.com/losadaf/crypto-aml-forensics-lab)** | OSINT · KYT · FATF | On-chain analysis case studies |
+
+<br/>
+
+## 🔭 Currently
+
+> **Building** the technical layer of compliance — one reproducible control at a time.
+
+<!-- TODO: Actualizar esta sección cuando cambie el foco de trabajo -->
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
+
+<sub><i>Tooling and frameworks only. No client data, no production credentials.</i></sub>
+
 </div>
