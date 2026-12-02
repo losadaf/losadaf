@@ -177,61 +177,13 @@ ACAMS · Exam Feb 2027
 
 <br/>
 
-## 🔭 Currently
+### 🚀 Currently
 
-<table>
-<tr>
-<td width="25%" align="center">
-
-<img src="https://img.shields.io/badge/🔨-BUILDING-1f6feb?style=for-the-badge" />
-
-</td>
-<td width="75%">
-
-**Compliance Sentinel** — a multi-agent AI system for automated regulatory horizon
-scanning across **MiCA, DORA, SEPBLAC and the EU AI Act**.
-
-</td>
-</tr>
-<tr>
-<td width="25%" align="center">
-
-<img src="https://img.shields.io/badge/🔬-RESEARCHING-6f42c1?style=for-the-badge" />
-
-</td>
-<td width="75%">
-
-**On-chain AML/CFT forensics** and **KYT risk-scoring methodologies** using OSINT data,
-with a focus on minimising false positives.
-
-</td>
-</tr>
-<tr>
-<td width="25%" align="center">
-
-<img src="https://img.shields.io/badge/📚-PREPARING-yellow?style=for-the-badge" />
-
-</td>
-<td width="75%">
-
-**ACAMS CAMS certification** — exam scheduled **February 2027**.
-
-</td>
-</tr>
-<tr>
-<td width="25%" align="center">
-
-<img src="https://img.shields.io/badge/🤝-OPEN_TO-3fb950?style=for-the-badge" />
-
-</td>
-<td width="75%">
-
-**Senior GRC · AML/CFT · AI Governance · Data Privacy (DPO)** leadership roles across
-**Banking, FinTech and Crypto-Asset Service Providers (CASPs)** in Spain and the EU.
-
-</td>
-</tr>
-</table>
+- **Building:** [`compliance-sentinel`](https://github.com/losadaf/compliance-sentinel) — a multi-agent AI system for automated regulatory horizon scanning across MiCA, DORA, SEPBLAC, and the EU AI Act.
+- **Researching:** On-chain AML/CFT forensics and KYT risk-scoring methodologies using OSINT data to minimize false positives.
+- **Preparing:** ACAMS **CAMS** certification (Exam scheduled: February 2027).
+- **Goal:** Bringing 20+ years of institutional risk management and legal governance into **AML/CFT, AI Governance, and MiCA compliance** — helping FinTechs and CASPs build auditable, scalable frameworks from the ground up.
+- **Open to:** Senior GRC & Data Privacy (DPO) roles, as well as **AML/CFT and AI Governance specialist or advisory positions** across Banking, FinTech, and Web3 in Spain and the EU.
 
 <br/>
 
