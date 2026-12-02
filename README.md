@@ -34,20 +34,24 @@ compliance **traceable, scalable and defensible** under supervisory review.
 
 ### 🧭 The gap I work in
 
-Most compliance teams understand the regulation but cannot instrument it.
-Most engineering teams can instrument anything but do not read the regulation.
+Compliance teams know what the regulation demands. Engineering teams know how to
+build the system that proves it is being met.
 
-**Both are needed. Rarely in the same person.**
+**The translation layer between them is where most programmes fail — and it is
+where I work.**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔨 What that looks like
 
-- Obligation → control traceability
-- Automated horizon scanning
-- Risk scoring with explainability
-- DPIA and RoPA that survive audit
+- **Obligation → control traceability** — every requirement mapped to an owner, a
+  test, and a piece of evidence
+- **Automated horizon scanning** — new MiCA/DORA guidance surfaced with a materiality
+  call, not an alert queue nobody reads
+- **Risk scoring with explainability** — a score a supervisor will accept and a
+  business can act on
+- **DPIA and RoPA that survive audit** — not paperwork to sign once
 
 </td>
 </tr>
@@ -165,9 +169,8 @@ ACAMS · Exam Feb 2027
 
 ## 🚀 Featured projects
 
-> [!NOTE]
-> Repositories are currently **private** pending internal review. They will be published
-> once the regulatory content is validated.
+Both are open for inspection. Methodology, checklists and case studies are
+documented — reuse them under the licence shown in each repository.
 
 | Project | Focus | What it does |
 |:--|:--|:--|
