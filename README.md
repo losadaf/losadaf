@@ -143,16 +143,18 @@ ACAMS · Exam Feb 2027
 **Financial Markets**
 150 h · Apr 2026
 <sub>`MiCA · crypto-asset taxation`</sub>
+<sub>`ADGN0015`</sub>
 
 </td>
 <td align="center" width="33%">
 
 <img src="https://img.shields.io/badge/✅-COMPLETED-3fb950?style=for-the-badge" />
 
-**Blockchain for**
-**Organisations**
+**Enterprise Open-Source**
+**Blockchain Solutions**
 150 h · Jun 2026
-<sub>`Hyperledger Fabric · Alastria DIDs`</sub>
+<sub>`Hyperledger Fabric · Alastria DIDs · MiCA`</sub>
+<sub>`IFCT84`</sub>
 
 </td>
 <td align="center" width="33%">
