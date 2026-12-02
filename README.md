@@ -157,14 +157,7 @@ ACAMS · Exam Feb 2027
 <sub>`IFCT84`</sub>
 
 </td>
-<td align="center" width="33%">
-
-<img src="https://img.shields.io/badge/🎯-TARGET-6f42c1?style=for-the-badge" />
-
-**CAMS Certification**
-<sub>ACAMS · Feb 2027</sub>
-
-</td>
+<td></td>
 </tr>
 </table>
 
