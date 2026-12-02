@@ -179,9 +179,59 @@ ACAMS · Exam Feb 2027
 
 ## 🔭 Currently
 
-> **Building** the technical layer of compliance — one reproducible control at a time.
+<table>
+<tr>
+<td width="25%" align="center">
 
-<!-- TODO: Actualizar esta sección cuando cambie el foco de trabajo -->
+<img src="https://img.shields.io/badge/🔨-BUILDING-1f6feb?style=for-the-badge" />
+
+</td>
+<td width="75%">
+
+**Compliance Sentinel** — a multi-agent AI system for automated regulatory horizon
+scanning across **MiCA, DORA, SEPBLAC and the EU AI Act**.
+
+</td>
+</tr>
+<tr>
+<td width="25%" align="center">
+
+<img src="https://img.shields.io/badge/🔬-RESEARCHING-6f42c1?style=for-the-badge" />
+
+</td>
+<td width="75%">
+
+**On-chain AML/CFT forensics** and **KYT risk-scoring methodologies** using OSINT data,
+with a focus on minimising false positives.
+
+</td>
+</tr>
+<tr>
+<td width="25%" align="center">
+
+<img src="https://img.shields.io/badge/📚-PREPARING-yellow?style=for-the-badge" />
+
+</td>
+<td width="75%">
+
+**ACAMS CAMS certification** — exam scheduled **February 2027**.
+
+</td>
+</tr>
+<tr>
+<td width="25%" align="center">
+
+<img src="https://img.shields.io/badge/🤝-OPEN_TO-3fb950?style=for-the-badge" />
+
+</td>
+<td width="75%">
+
+**Senior GRC · AML/CFT · AI Governance · Data Privacy (DPO)** leadership roles across
+**Banking, FinTech and Crypto-Asset Service Providers (CASPs)** in Spain and the EU.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
