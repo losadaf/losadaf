@@ -120,7 +120,7 @@ DPO · AEPD / CERPER
 
 <img src="https://img.shields.io/badge/⏳-IN_PROGRESS-yellow?style=for-the-badge" />
 
-**CAMS**
+**CAMS Certification**
 ACAMS · Exam Feb 2027
 
 </td>
@@ -130,6 +130,7 @@ ACAMS · Exam Feb 2027
 
 **AI Governance, Risk & Compliance**
 200 h · Nov 2026
+<sub>`EU AI Act · ISO/IEC 42001`</sub>
 
 </td>
 </tr>
@@ -138,26 +139,28 @@ ACAMS · Exam Feb 2027
 
 <img src="https://img.shields.io/badge/✅-COMPLETED-3fb950?style=for-the-badge" />
 
-**Enterprise Open-Source**
-**Blockchain Solutions**
-150 h · Jun 2026
+**Blockchain in**
+**Financial Markets**
+150 h · Apr 2026
+<sub>`MiCA · crypto-asset taxation`</sub>
 
 </td>
 <td align="center" width="33%">
 
 <img src="https://img.shields.io/badge/✅-COMPLETED-3fb950?style=for-the-badge" />
 
-**Blockchain in**
-**Financial Markets**
-150 h · Apr 2026
+**Blockchain for**
+**Organisations**
+150 h · Jun 2026
+<sub>`Hyperledger Fabric · Alastria DIDs`</sub>
 
 </td>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/▶-NEXT-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🎯-TARGET-6f42c1?style=for-the-badge" />
 
-**MiCA in practice**
-<sub>Regulation (EU) 2023/1114</sub>
+**CAMS Certification**
+<sub>ACAMS · Feb 2027</sub>
 
 </td>
 </tr>
