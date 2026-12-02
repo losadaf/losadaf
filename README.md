@@ -52,6 +52,8 @@ where I work.**
 - **Risk scoring with explainability** — a score a supervisor will accept and a
   business can act on
 - **DPIA and RoPA that survive audit** — not paperwork to sign once
+- **Risk-based approach, documented** — exposure classes, typology matrices and
+  false-positive rules you can audit, not a policy PDF
 
 </td>
 </tr>
@@ -86,6 +88,10 @@ where I work.**
 <img src="https://img.shields.io/badge/MAGERIT_%2F_PILAR-ENS-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/COBIT-Governance-30363d?style=flat-square" />
 <img src="https://img.shields.io/badge/MITRE_ATT%26CK-Threat_informed-30363d?style=flat-square" />
+<br/>
+<img src="https://img.shields.io/badge/RBA-Risk--Based_Approach-1f6feb?style=flat-square" />
+<img src="https://img.shields.io/badge/RegTech-Documentation-30363d?style=flat-square" />
+<img src="https://img.shields.io/badge/Evidence--grade-Audit_trail-30363d?style=flat-square" />
 
 </div>
 
