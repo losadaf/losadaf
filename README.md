@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-**Regulation defines what must be controlled. Engineering proves it.**
+**Regulation sets what has to be controlled. I build the proof that it is.**
 
 <br/>
 
@@ -20,11 +20,10 @@
 
 ## 🎯 What I do
 
-I turn regulatory obligations into **executable, auditable controls**.
-
-Twenty-plus years reading regulation from the inside — insurance, financial services,
-corporate governance — and the last few years building the technical layer that makes
-compliance **traceable, scalable and defensible** under supervisory review.
+I read regulation from the inside for over twenty years — insurance, financial
+services, corporate governance. The last few years I have been building the part
+that was missing: the technical layer that turns an obligation into something you
+can measure, trace and defend in front of a supervisor.
 
 <br/>
 
@@ -32,26 +31,26 @@ compliance **traceable, scalable and defensible** under supervisory review.
 <tr>
 <td width="50%" valign="top">
 
-### 🧭 The gap I work in
+### 🧭 Where I work
 
-Compliance teams know what the regulation demands. Engineering teams know how to
-build the system that proves it is being met.
+I see myself as a translator. The compliance team knows what the rule demands.
+The engineering team knows how to build the system that proves it is being met.
+Between the two there is almost always a gap, and that is where programmes fall.
 
-**The translation layer between them is where most programmes fail — and it is
-where I work.**
+**That gap is my job.**
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔨 What that looks like
 
-- **Obligation → control traceability** — every requirement mapped to an owner, a
-  test, and a piece of evidence
-- **Automated horizon scanning** — new MiCA/DORA guidance surfaced with a materiality
-  call, not an alert queue nobody reads
-- **Risk scoring with explainability** — a score a supervisor will accept and a
-  business can act on
-- **DPIA and RoPA that survive audit** — not paperwork to sign once
+- **Every obligation has an owner, a test and a piece of evidence** — or it is
+  not controlled
+- **Horizon scanning that separates signal from noise**, with a materiality call
+  instead of an alert queue nobody reads
+- **A risk score is only worth something if you can explain it** — the supervisor
+  has to accept it, the business has to act on it
+- **A DPIA and a RoPA that survive the audit** — not paperwork signed once
 - **Risk-based approach, documented** — exposure classes, typology matrices and
   false-positive rules you can audit, not a policy PDF
 
@@ -177,11 +176,13 @@ ACAMS · Exam Feb 2027
 
 <div align="center">
 
-[![Stack map — one output, two functions, four repositories](assets/stack-map.svg)](https://github.com/losadaf?tab=repositories)
+[![Stack map — one output, two functions, three repositories](assets/stack-map.svg)](https://github.com/losadaf?tab=repositories)
 
 </div>
 
-The four public repositories are **two functions**, not four demos:
+Three public repositories, two functions. They are not separate demos — they are
+the two halves of the same thing. One finds the obligation and investigates it.
+The other turns it into a document that survives an inspection.
 
 <table>
 <tr>
@@ -208,9 +209,9 @@ Article 7 audit with a pre-publication gate.
 </tr>
 </table>
 
-**The connection is the point:** an alert that cannot be explained in a document
-is noise, and a document that is not anchored to a real obligation is theatre.
-The two functions meet in the same artefact.
+**Why the link matters:** an alert that cannot be explained in a document is noise,
+and a document that does not answer a real obligation is useless. My role is to make
+the two converge.
 
 <br/>
 

@@ -67,10 +67,10 @@ def build():
     ax.axis("off")
 
     # ---------------- Header ----------------
-    ax.text(6.8, 8.10, "One output, two functions, four repositories",
+    ax.text(6.8, 8.10, "One output, two functions, three repositories",
             color=DARK, fontsize=19, fontweight="bold", ha="center", va="center")
     ax.text(6.8, 7.70,
-            "Every obligation ends in a document. Every alert ends in the same place.",
+            "An alert that cannot be explained in a document is noise. My role is to make the two converge.",
             color=GREY, fontsize=11, ha="center", va="center", style="italic")
 
     # ================================================================
@@ -165,8 +165,7 @@ def build():
                                 boxstyle="round,pad=0.0,rounding_size=0.14",
                                 facecolor=DARK, edgecolor="none", zorder=2))
     ax.text(6.78, 0.93,
-            "Working in the gap: compliance knows what is required,  "
-            "engineering knows how to prove it —  I build the layer where the two meet.",
+            "Regulation sets what has to be controlled. I build the proof that it is.",
             color="white", fontsize=10.4, fontweight="bold",
             ha="center", va="center", zorder=3)
 
