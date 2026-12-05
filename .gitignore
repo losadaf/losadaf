@@ -19,3 +19,6 @@ credentials.json
 
 # --- Logs ---
 *.log
+
+# --- Generated review artefacts ---
+assets/_*.png

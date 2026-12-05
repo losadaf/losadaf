@@ -1,0 +1,7 @@
+# Only needed to regenerate assets/stack-map.svg
+#
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+#   .venv/bin/python make_stack_map.py
+#
+# Output is SVG so GitHub renders it inline and the text stays selectable.
+matplotlib>=3.7

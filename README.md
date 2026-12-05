@@ -173,16 +173,57 @@ ACAMS · Exam Feb 2027
 
 <br/>
 
+## 🗺️ How the pieces fit
+
+<div align="center">
+
+[![Stack map — one output, two functions, four repositories](assets/stack-map.svg)](https://github.com/losadaf?tab=repositories)
+
+</div>
+
+The four public repositories are **two functions**, not four demos:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🔎 DETECT** — find the obligation, investigate the exposure
+
+[`compliance-sentinel`](https://github.com/losadaf/compliance-sentinel) scans
+primary sources and produces a materiality-scored alert with a human gate.
+[`crypto-aml-forensics-lab`](https://github.com/losadaf/crypto-aml-forensics-lab)
+takes the on-chain side of the same question: what is the exposure, and can
+you prove it?
+
+</td>
+<td width="50%" valign="top">
+
+**📐 DOCUMENT** — turn it into something a supervisor will accept
+
+[`mica-whitepaper-framework`](https://github.com/losadaf/mica-whitepaper-framework)
+holds the requirement side: checklists, drafting standards, and a worked
+Article 7 audit with a pre-publication gate.
+
+</td>
+</tr>
+</table>
+
+**The connection is the point:** an alert that cannot be explained in a document
+is noise, and a document that is not anchored to a real obligation is theatre.
+The two functions meet in the same artefact.
+
+<br/>
+
 ## 🚀 Featured projects
 
 All three are public. Methodology, checklists and case studies are documented —
 reuse them under the licence shown in each repository.
 
-| Project | Focus | What it does |
-|:--|:--|:--|
-| **[Compliance Sentinel](https://github.com/losadaf/compliance-sentinel)** | MiCA · DORA · EU AI Act · SEPBLAC | Multi-agent AI for regulatory horizon scanning |
-| **[MiCA Whitepaper Framework](https://github.com/losadaf/mica-whitepaper-framework)** | Reg. (EU) 2023/1114 · Title II | White paper requirements, Art. 4–15 |
-| **[Crypto AML Forensics Lab](https://github.com/losadaf/crypto-aml-forensics-lab)** | OSINT · KYT · FATF | On-chain analysis case studies |
+| Project | Function | Focus | What it does |
+|:--|:--|:--|:--|
+| **[Compliance Sentinel](https://github.com/losadaf/compliance-sentinel)** | 🔎 Detect | MiCA · DORA · EU AI Act · SEPBLAC | Multi-agent AI for regulatory horizon scanning |
+| **[Crypto AML Forensics Lab](https://github.com/losadaf/crypto-aml-forensics-lab)** | 🔎 Detect | OSINT · KYT · FATF | On-chain analysis case studies |
+| **[MiCA Whitepaper Framework](https://github.com/losadaf/mica-whitepaper-framework)** | 📐 Document | Reg. (EU) 2023/1114 · Title II | White paper requirements, Art. 4–15, Art. 7 audit |
 
 <br/>
 
